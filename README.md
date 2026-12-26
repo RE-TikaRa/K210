@@ -1,4 +1,4 @@
-# Maix-Bit (K210) 备份与工具仓库
+# Maix-Bit (K210) 
 
 ## 目录结构
 - `firmware_backup/`：第一块板子（COM6）`/flash` 完整备份
